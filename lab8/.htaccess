@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /web/lab8/
+    
+    # Если запрашивают не файл и не папку
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Перенаправляем всё на index.php
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
