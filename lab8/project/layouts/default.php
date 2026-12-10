@@ -115,7 +115,7 @@
             <div class="footer-content">
                 <p>&copy; 2026 MVC Фреймворк | Лабораторная работа №8</p>
                 <p>
-                    <strong>Автор:</strong> Andrew | 
+                    <strong>Автор:</strong> Danila | 
                     <strong>Курс:</strong> Web-программирование
                 </p>
                 <p>
