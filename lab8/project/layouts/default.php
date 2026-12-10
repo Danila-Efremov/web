@@ -13,7 +13,7 @@
     
     <!-- Дополнительные мета-теги -->
     <meta name="description" content="Лабораторная работа №8 - MVC Фреймворк">
-    <meta name="author" content="Andrew">
+    <meta name="author" content="Danila">
 </head>
 <body>
     
@@ -113,13 +113,13 @@
     <footer class="site-footer">
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2025 MVC Фреймворк | Лабораторная работа №8</p>
+                <p>&copy; 2026 MVC Фреймворк | Лабораторная работа №8</p>
                 <p>
                     <strong>Автор:</strong> Andrew | 
                     <strong>Курс:</strong> Web-программирование
                 </p>
                 <p>
-                    <a href="https://github.com/xImDoctor/web-labs" target="_blank">
+                    <a href="https://github.com/Danila-Efremov/web" target="_blank">
                         Репозиторий с кодом
                     </a>
                 </p>
