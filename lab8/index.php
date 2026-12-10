@@ -4,7 +4,7 @@
 	error_reporting(E_ALL);
 	ini_set('display_errors', 'on');
 
-	define('BASE_PATH', '/lab8');
+	define('BASE_PATH', '/web/lab8');
 
 	require_once __DIR__ . '/project/config/connection.php';
 	
